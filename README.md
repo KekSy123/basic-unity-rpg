@@ -36,13 +36,13 @@ For the game and level design, I wanted something that felt realistic but still 
 <img width="400" alt="image" src="https://github.com/user-attachments/assets/78659803-3890-49c5-baa5-7499d3f0db57" />
 
 - Designing the Forest:
-<img width="400" alt="image" src="https://github.com/user-attachments/assets/f04e6887-2c85-47df-be12-d02fccd11e23" />
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/f04e6887-2c85-47df-be12-d02fccd11e23" />
 
 - Dungeon Entry:
-<img width="400" alt="image" src="https://github.com/user-attachments/assets/bb2ae0a1-20e7-43bb-8ea4-ba3b8d3b1279" />
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/bb2ae0a1-20e7-43bb-8ea4-ba3b8d3b1279" />
 
 - Inside Dungeon:
-<img width="400" alt="image" src="https://github.com/user-attachments/assets/7190e1f1-5ed3-49e0-97fd-8b5e81927e62" />
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/7190e1f1-5ed3-49e0-97fd-8b5e81927e62" />
 
 
 
