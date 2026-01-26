@@ -45,7 +45,9 @@ For the game and level design, I wanted something that felt realistic but still 
 <img width="600" alt="image" src="https://github.com/user-attachments/assets/7190e1f1-5ed3-49e0-97fd-8b5e81927e62" />
 
 
+If you’re curious about how everything works under the hood, the wiki goes into much more detail :)
 
+### 📒 [GAME WIKI](https://github.com/KekSy123/basic-unity-rpg/wiki)
 
 
 
