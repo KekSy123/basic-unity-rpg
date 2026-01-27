@@ -52,18 +52,19 @@ If the player runs too far away, the enemy stops following and returns to idle:
 For the game and level design, I wanted something that felt realistic but still a bit magical and mystical. I ended up going with the idea of an abandoned forest surrounding a small town, with enemies lurking outside the safe area. The player would be able to explore the forest, fight enemies, and return to the town to accept quests. And it also gave me a chance to practice my own level design ideas.
 
 - Designing the town:
-<img width="400" alt="image" src="https://github.com/user-attachments/assets/8f384766-61fb-43a0-959f-71fb9c716149" />
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/727301cf-b9a6-4a6c-9d63-303d6ed7bcd2" />
 
-<img width="400" alt="image" src="https://github.com/user-attachments/assets/78659803-3890-49c5-baa5-7499d3f0db57" />
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/d674c430-0386-4ce6-bb0d-87f6ba89c662" />
 
 - Designing the Forest:
-<img width="600" alt="image" src="https://github.com/user-attachments/assets/f04e6887-2c85-47df-be12-d02fccd11e23" />
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/60c0b520-2873-4503-8e12-1c68b54e6b99" />
 
 - Dungeon Entry:
-<img width="600" alt="image" src="https://github.com/user-attachments/assets/bb2ae0a1-20e7-43bb-8ea4-ba3b8d3b1279" />
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/4f9b2f9e-7def-434d-8a5a-5013f38c56c1" />
 
 - Inside Dungeon:
-<img width="600" alt="image" src="https://github.com/user-attachments/assets/7190e1f1-5ed3-49e0-97fd-8b5e81927e62" />
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/7684b933-5bd3-4649-ab38-bd822d9bcd65" />
+
 
 
 
